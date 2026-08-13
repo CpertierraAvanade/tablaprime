@@ -1,0 +1,12 @@
+<!-- Es importante dar al contenedor una altura definida:
+     la tabla ajusta su alto al contenedor (verticalScroll.fitToContainer). -->
+<div style="height: 100vh;">
+  <ecs-primeng-table
+    #dt
+    [tableOptions]="tableOptions"
+    (onDataEndUpdate)="onDataUpdated()"
+    (onRowSelect)="onRowSelect($event)"
+    (onRowUnselect)="onRowUnselect($event)"
+    (onRowCheckboxChange)="onRowCheckboxChange($event)"
+  />
+</div>
